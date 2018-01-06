@@ -5,7 +5,6 @@ Using "require()" instead of "If Then" is more efficiency
 ### Example:
 function send(uint amount) {
     require(amount < totalAmount); //It's better than "If amount<totalAmount then ..."
-    ...
 }
 ### Gas Cost:
 Using "require()" will refund the remaining gas if ()=false
